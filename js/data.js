@@ -1706,7 +1706,7 @@ const cosmosData = [
     col: 33,
     type: "video",
     caption: "Rave 2004",
-    caption2: "Rave \u00A0\u00A0\u00A0\u00A0 06X8m projection \u00A0\u00A0\u00A0\u00A0 56'SD \u00A0\u00A0\u00A0\u00A0 2004",
+    caption2: "Rave \u00A0\u00A0\u00A0\u00A0 6X8m projection \u00A0\u00A0\u00A0\u00A0 56'SD \u00A0\u00A0\u00A0\u00A0 2004",
     media: "media/video/V027_RAVEbonecas_01.webm",
     poster: "media/posters/V027_RAVEbonecas_01.jpg",
     thumbTime: 19,
