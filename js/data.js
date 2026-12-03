@@ -2018,7 +2018,7 @@ const cosmosData = [
     caption: "Efeminização",
     caption2:
       "Efeminização em António e Cleópatra de William Shakespeare \u00A0\u00A0\u00A0\u00A0 FLUP \u00A0\u00A0\u00A0\u00A0 2004",
-    text: "Um herói a quem a amante alcooliza e veste com as suas roupas (...) de mulher. Um herói travestido de mulher assim como os rapazes actores. Um rapaz vestido de mulher que veste, também de mulher, um homem. Que veste o homem.",
+    text: "Um herói a quem a amante alcooliza e veste com as suas roupas de mulher. Um herói travestido de mulher assim como os rapazes actores. Um rapaz vestido de mulher que veste, também de mulher, um homem. Que veste o homem.",
     next: "F062-3",
   },
 
