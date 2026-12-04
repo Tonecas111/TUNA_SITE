@@ -513,7 +513,7 @@ const cosmosData = [
     type: "fotografia",
     caption: "#k3 2018",
     caption2: "Diana \u00A0\u00A0\u00A0\u00A0 #K3 \u00A0\u00A0\u00A0\u00A0 2018",
-    media: "media/images/F062-3_dianaLIVRO.webp",
+    media: "media/images/F062-3_dianaLIVROb.webp",
     next: "V007",
   },
 
