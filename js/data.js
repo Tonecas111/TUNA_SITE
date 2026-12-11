@@ -2193,7 +2193,7 @@ const cosmosData = [
     caption: "Afinidade",
     caption2:
       "Fixar o Que Não Pode Ser Fixado \u00A0\u00A0\u00A0\u00A0 Teatro do Vestido – um dicionário \u00A0\u00A0\u00A0\u00A0 Bicho do Mato \u00A0\u00A0\u00A0\u00A0 2018",
-    text: '(…) Não sobre as qualidades da sua dramaturgia mas sobre afinidade, sobre imanência, sobre blocos de sensações. Percepto, palimpsesto, rizoma. Os conceitos, agora lentes, lupas que explodem no interior da cena; domínios que me ferem, que me desfazem, que me alimentam. (…)\n\n "O acto de resistência, parece-me, tem dois lados: é humano e é também um acto artístico. Apenas o acto de resistência resiste à morte, seja na forma de uma obra de arte, seja na forma de uma luta de homens." (Deleuze, 1987)',
+    text: 'Não sobre as qualidades da sua dramaturgia mas sobre afinidade, sobre imanência, sobre blocos de sensações. Percepto, palimpsesto, rizoma. Os conceitos, agora lentes, lupas que explodem no interior da cena; domínios que me ferem, que me desfazem, que me alimentam. \n\n "O acto de resistência, parece-me, tem dois lados: é humano e é também um acto artístico. Apenas o acto de resistência resiste à morte, seja na forma de uma obra de arte, seja na forma de uma luta de homens." (Deleuze, 1987)',
     next: "T025",
   },
 
