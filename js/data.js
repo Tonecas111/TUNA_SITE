@@ -371,7 +371,7 @@ const cosmosData = [
     caption: "Maria do Céu 2010",
     caption2: "Maria do Céu \u00A0\u00A0\u00A0\u00A0 2010",
     media: "media/images/F044_CEU_RIBEIRO.webp",
-    next: "F162",
+    next: "F412",
   },
 
   {
@@ -404,7 +404,7 @@ const cosmosData = [
     caption: "IR 2017",
     caption2: "Celine \u00A0\u00A0\u00A0\u00A0 2017",
     media: "media/images/F048-2_celineIR.webp",
-    next: "F089-3",
+    next: "F414",
   },
 
   {
@@ -1120,7 +1120,7 @@ const cosmosData = [
     caption: "Nuno 2024",
     caption2: "Nuno \u00A0\u00A0\u00A0\u00A0 2024",
     media: "media/images/F219-2_cpNUNO.webp",
-    next: "F084",
+    next: "F416",
   },
 
   {
@@ -1409,6 +1409,67 @@ const cosmosData = [
     next: "F090-2",
   },
 
+  {
+    id: "F412",
+    row: 16,
+    col: 37,
+    type: "fotografia",
+    caption: "Maria 1987",
+    caption2: "Maria \u00A0\u00A0\u00A0\u00A0 1987",
+    media: "media/images/F412_MARIAsolarizacao-.webp",
+    next: "F162",
+  },
+
+  {
+    id: "F413",
+    row: 3,
+    col: 26,
+    type: "fotografia",
+    caption: "Ana 1986",
+    caption2: "Carolina \u00A0\u00A0\u00A0\u00A0 1986",
+    media: "media/images/F413_ANAriscas-.webp",
+    next: "F415",
+  },
+  {
+    id: "F414",
+    row: 2,
+    col: 33,
+    type: "fotografia",
+    caption: "B 2018",
+    caption2: "B \u00A0\u00A0\u00A0\u00A0 2018",
+    media: "media/images/F414_BOYtodos.webp",
+    next: "F089-3",
+  },
+  {
+    id: "F415",
+    row: 11,
+    col: 11,
+    type: "fotografia",
+    caption: "#4 2019",
+    caption2: "C #4 \u00A0\u00A0\u00A0\u00A0 CP 2019",
+    media: "media/images/F415_CELINElivro10.webp",
+    next: "T013",
+  },
+  {
+    id: "F416",
+    row: 1,
+    col: 40,
+    type: "fotografia",
+    caption: "#4 2018",
+    caption2: "#4 \u00A0\u00A0\u00A0\u00A0 2018",
+    media: "media/images/F416_CELINElivro11.webp",
+    next: "F084",
+  },
+  {
+    id: "F417",
+    row: 10,
+    col: 4,
+    type: "fotografia",
+    caption: "B 2017",
+    caption2: "B \u00A0\u00A0\u00A0\u00A0 2017",
+    media: "media/images/F417_CADERNOtuna10.webp",
+    next: "F074-2",
+  },
   // ===== VIDEO =====
 
   {
@@ -1526,7 +1587,7 @@ const cosmosData = [
     media: "media/video/V010 Primavera 20.webm",
     poster: "media/posters/V010_PRIMAVERA_01.jpg",
     thumbTime: 12,
-    next: "F074-2",
+    next: "F417",
   },
 
   {
@@ -2043,7 +2104,7 @@ const cosmosData = [
     caption2:
       "Efeminização em António e Cleópatra de William Shakespeare \u00A0\u00A0\u00A0\u00A0 FLUP \u00A0\u00A0\u00A0\u00A0 2004",
     text: 'Afinal tal como o nosso mundo está em constante movimento assim está também a obra literária, o texto e o mundo constroem juntos o texto e o mundo. (...) "as obras de ficção em literatura e as suas correlativas noutras artes desempenham um papel preeminente na feitura do mundo; os nossos mundos são tanto uma herança dos cientistas, biógrafos e historiadores como o são dos romancistas, dos dramaturgos e dos pintores" - Nelson Goodman',
-    next: "T013",
+    next: "F413",
   },
 
   {
