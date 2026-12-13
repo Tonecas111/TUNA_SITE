@@ -1428,7 +1428,7 @@ const cosmosData = [
     caption: "Ana 1986",
     caption2: "Ana \u00A0\u00A0\u00A0\u00A0 1986",
     media: "media/images/F413_ANAriscas-.webp",
-    next: "F415",
+    next: "T013",
   },
   
   {
@@ -1440,17 +1440,6 @@ const cosmosData = [
     caption2: "B \u00A0\u00A0\u00A0\u00A0 2018",
     media: "media/images/F414_BOYtodos.webp",
     next: "F089-3",
-  },
-  
-  {
-    id: "F415",
-    row: 11,
-    col: 11,
-    type: "fotografia",
-    caption: "#4 2019",
-    caption2: "C #4 \u00A0\u00A0\u00A0\u00A0 CP 2019",
-    media: "media/images/F415_CELINElivro10.webp",
-    next: "T013",
   },
   
   {
