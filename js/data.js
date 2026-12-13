@@ -1426,10 +1426,11 @@ const cosmosData = [
     col: 26,
     type: "fotografia",
     caption: "Ana 1986",
-    caption2: "Carolina \u00A0\u00A0\u00A0\u00A0 1986",
+    caption2: "Ana \u00A0\u00A0\u00A0\u00A0 1986",
     media: "media/images/F413_ANAriscas-.webp",
     next: "F415",
   },
+  
   {
     id: "F414",
     row: 2,
@@ -1440,6 +1441,7 @@ const cosmosData = [
     media: "media/images/F414_BOYtodos.webp",
     next: "F089-3",
   },
+  
   {
     id: "F415",
     row: 11,
@@ -1450,6 +1452,7 @@ const cosmosData = [
     media: "media/images/F415_CELINElivro10.webp",
     next: "T013",
   },
+  
   {
     id: "F416",
     row: 1,
@@ -1460,6 +1463,7 @@ const cosmosData = [
     media: "media/images/F416_CELINElivro11.webp",
     next: "F084",
   },
+  
   {
     id: "F417",
     row: 10,
@@ -1470,6 +1474,7 @@ const cosmosData = [
     media: "media/images/F417_CADERNOtuna10.webp",
     next: "F074-2",
   },
+  
   // ===== VIDEO =====
 
   {
