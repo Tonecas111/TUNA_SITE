@@ -1438,7 +1438,7 @@ const cosmosData = [
     type: "fotografia",
     caption: "B 2018",
     caption2: "B \u00A0\u00A0\u00A0\u00A0 2018",
-    media: "media/images/F414_BOYtodos.webp",
+    media: "media/images/F414_BOYtodosB.webp",
     next: "F089-3",
   },
   
