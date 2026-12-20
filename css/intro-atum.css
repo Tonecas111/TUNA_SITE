@@ -1,0 +1,25 @@
+/* ============================================================
+   INTRO (atum a mergulhar)
+   Full-screen layer created by js/intro-atum.js. It sits above
+   everything else (tooltip is 9999) and is removed at the end.
+   ============================================================ */
+#atum-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: #e23034; /* same red as the video: no flash while it loads */
+  transition: opacity 0.9s ease;
+}
+
+#atum-intro video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* Exit: fades out, revealing the cosmos underneath */
+#atum-intro.sair {
+  opacity: 0;
+  pointer-events: none;
+}
