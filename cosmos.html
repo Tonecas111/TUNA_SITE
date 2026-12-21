@@ -38,18 +38,11 @@
     <div id="cosmos"></div>
     <!-- Floating label shown on hover/focus over a project point -->
     <div id="tooltip"></div>
-    <!-- Mobile warning (shown only on first visit on small screens) -->
-    <!-- Mobile warning (shown only on first visit on small screens) -->
-    <div id="mobile-warn-backdrop" class="hidden"></div>
-    <div id="mobile-warn" class="hidden" role="dialog" aria-modal="true">
-      <div class="mobile-warn-content">
-        <button id="btn-mobile-warn-close" aria-label="Close">×</button>
-        <p>
-          For the best experience, browsing on a tablet or desktop is
-          recommended.
-        </p>
-      </div>
-    </div>
+    <!-- Mobile only (shown via body.cosmos-mobile, set by cosmos.js):
+         gradient behind the hint so the text stays readable over the icons -->
+    <div id="mobile-fade" aria-hidden="true"></div>
+    <p id="mobile-hint">Tap anywhere on the screen to explore</p>
+
     <!-- Scripts (load order matters)
          data.js: project dataset (titles, coordinates, metadata)
          intro.js: handles the opening animation

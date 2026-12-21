@@ -16,80 +16,6 @@
   src: url(IBMPlexSans-VariableFont_wdth\,wght.ttf);
 }
 
-/* ============================================================
-   MOBILE WARNING
-   First-visit notice shown on small screens, styled like the
-   overlay's .full-text card.
-   ============================================================ */
-
-#mobile-warn-backdrop {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.78);
-  z-index: 1001;
-}
-
-/* Card itself — reuses the look of .full-text */
-#mobile-warn .mobile-warn-content {
-  width: var(--largura-texto);
-  max-width: 100%;
-  padding: 20px 36px;
-  background: var(--preto);
-  border: 0.2px solid grey;
-  color: var(--branco);
-  font-size: var(--texto-pequeno);
-  line-height: 1.5;
-  font-weight: 300;
-  font-family: "IBM Plex Sans", sans-serif;
-
-  text-align: center;
-}
-
-#mobile-warn {
-  position: fixed;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  z-index: 1002;
-  max-width: calc(100vw - 32px);
-  max-height: calc(100vh - 32px);
-  padding: 1rem;
-  box-sizing: border-box;
-}
-
-/* Make the card positioning context for the absolute close button */
-#mobile-warn .mobile-warn-content {
-  position: relative;
-}
-
-/* Close "×" — plain glyph, no circle, top-right corner inside the card */
-#mobile-warn #btn-mobile-warn-close {
-  position: absolute;
-  top: 6px;
-  right: 10px;
-  background: transparent;
-  border: none;
-  color: var(--branco);
-  font-family: inherit;
-  font-size: 1.4rem;
-  font-weight: 300;
-  line-height: 1;
-  cursor: pointer;
-  padding: 0;
-  transition: opacity 0.2s ease;
-  opacity: 0.7;
-}
-
-#mobile-warn #btn-mobile-warn-close:hover {
-  opacity: 1;
-}
-
-/* Hidden state */
-#mobile-warn.hidden,
-#mobile-warn-backdrop.hidden {
-  display: none;
-}
-
 /* ---------- Base / root ----------
    Full-viewport canvas with no page scroll — the layout is
    designed to fit the screen exactly (grid auto-sizes to it). */
@@ -304,4 +230,100 @@ body::after {
    so the tooltip appears to the LEFT of the cursor instead. */
 #tooltip.flip {
   transform: translate(calc(-100% - 12px), -50%);
+}
+
+/* ============================================================
+   MOBILE COSMOS
+   Active only when JS adds .cosmos-mobile to <body> and
+   .cosmos--mobile to #cosmos (see MOBILE_BREAKPOINT in
+   cosmos.js). The background image and the "+" button stay
+   exactly as on desktop.
+   ============================================================ */
+
+/* The grid becomes a free canvas: icons are absolutely
+   positioned inside it and the whole area is one big tap target. */
+#cosmos.cosmos--mobile {
+  display: block;
+  padding: 0;
+  min-height: 0; /* the 100vh from desktop would overshoot behind the mobile browser bars */
+  overflow: hidden;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Free-floating icon. Size and opacity are set from JS
+   (MOBILE_CONFIG); the transform is rewritten every frame. */
+.m-symbol {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  object-fit: contain;
+  pointer-events: none; /* taps always reach #cosmos */
+  user-select: none;
+  -webkit-user-drag: none;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+/* No tooltip on mobile */
+.cosmos-mobile #tooltip {
+  display: none;
+}
+
+/* Bottom fade + hint: hidden on desktop, shown on mobile only */
+#mobile-fade,
+#mobile-hint {
+  display: none;
+}
+
+body.cosmos-mobile {
+  --mobile-fade-color: var(
+    --preto
+  ); /* solid colour at the bottom; match the cosmos background */
+  --mobile-fade-height: 180px; /* height of the gradient zone */
+}
+
+/* Soft gradient: transparent on top, solid at the bottom, so the
+   hint text stays readable over the icons. Never blocks taps. */
+.cosmos-mobile #mobile-fade {
+  display: block;
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--mobile-fade-height);
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    var(--mobile-fade-color) 65%
+  );
+  /* Same gradient, but starting from the SAME colour at 0% alpha
+     (avoids a greyish band on some browsers when the colour isn't black).
+     Browsers without color-mix() ignore this line and keep the one above. */
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--mobile-fade-color) 0%, transparent) 0%,
+    var(--mobile-fade-color) 65%
+  );
+  pointer-events: none;
+  z-index: 3; /* above #cosmos (2), below the "+" button (1000) */
+}
+
+.cosmos-mobile #mobile-hint {
+  display: block;
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 28px);
+  padding: 0 24px;
+  text-align: center;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: var(--texto-grande);
+  font-weight: 300;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  color: var(--cor-destaque);
+  pointer-events: none;
+  z-index: 4;
 }
