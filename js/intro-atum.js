@@ -5,8 +5,7 @@
 // ============================================================
 (function () {
   const INTRO_CONFIG = {
-    oncePerSession: true, // false = also play when coming back from the galaxy
-    playOnReload: true, // play again when the page is refreshed
+    oncePerSession: true, // once per tab, refreshes included; false = always play
     startTimeout: 5000, // ms to wait for the video before giving up
     fade: 900, // ms, same as the transition in intro-atum.css
   };
@@ -26,8 +25,6 @@
   } catch (e) {
     /* storage unavailable: just play it */
   }
-  const nav = performance.getEntriesByType("navigation")[0];
-  if (INTRO_CONFIG.playOnReload && nav && nav.type === "reload") seen = false;
 
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!forced && (reduced || (INTRO_CONFIG.oncePerSession && seen))) return;
