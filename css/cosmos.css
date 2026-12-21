@@ -323,7 +323,7 @@ body.cosmos-mobile {
   font-weight: 300;
   line-height: 1.4;
   letter-spacing: 0.02em;
-  color: var(--cor-destaque);
+  color: var(--branco);
   pointer-events: none;
   z-index: 4;
 }

@@ -76,6 +76,8 @@
     }
     intro.classList.add("sair");
     setTimeout(() => intro.remove(), INTRO_CONFIG.fade);
+    // cosmos.js waits for this before prefetching the galaxy assets
+    document.dispatchEvent(new Event("atum-intro-end"));
   }
 
   function onKey(e) {

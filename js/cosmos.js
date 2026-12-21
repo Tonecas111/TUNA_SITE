@@ -577,7 +577,15 @@ const rand = (min, max) => min + Math.random() * (max - min);
 // ============================================================
 window.addEventListener("load", () => {
   // Small delay so we don't compete with the cosmos initial load
-  setTimeout(prefetchGalaxiaAssets, 1200);
+  const start = () => setTimeout(prefetchGalaxiaAssets, 1200);
+
+  // Wait for the intro to end: creating all these <video> elements
+  // while it plays freezes the intro video in Firefox
+  if (document.querySelector("#atum-intro:not(.sair)")) {
+    document.addEventListener("atum-intro-end", start, { once: true });
+  } else {
+    start();
+  }
 });
 
 function prefetchGalaxiaAssets() {
