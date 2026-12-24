@@ -2293,9 +2293,9 @@ const cosmosData = [
     row: 11,
     col: 30,
     type: "texto",
-    caption: "Largo do Intendente",
+    caption: "Intendente",
     caption2: "Do Largo ou Do Tirar pelo Natural \u00A0\u00A0\u00A0\u00A0 Catalogue \u00A0\u00A0\u00A0\u00A0 2020",
-    text: "O Largo do Intendente encontra-se num estado de metamorfose como grande parte da cidade de Lisboa. (…) Alguns de nós parte, muda de lugar. Muda a sua geografia e a sua identidade que pertencia aquele lugar que já não é seu. Há de certa forma uma espécie de morte. O retrato faz o elogio do monumento, do que já não existe. Do passado. Feito ao natural, presencialmente, olhos nos olhos. De como é, se se pode dizer assim, participar numa ideia de realidade - ainda que existam realidades – que combata a ideia de fronteira. Que ao tirar pelo natural se invente um novo conhecimento, de humanidade.\nIdosos, sem-abrigo, consumidores de substâncias psicoativas, antigos lojistas. É este o corpus deste trabalho.",
+    text: "O Largo do Intendente encontra-se num estado de metamorfose como grande parte da cidade de Lisboa. (…) Alguns de nós parte, muda de lugar. Muda a sua geografia e a sua identidade que pertencia aquele lugar que já não é seu. Há de certa forma uma espécie de morte. O retrato faz o elogio do monumento, do que já não existe. Do passado. Feito ao natural, presencialmente, olhos nos olhos. De como é, se se pode dizer assim, participar numa ideia de realidade que combata a ideia de fronteira. Que ao tirar pelo natural se invente um novo conhecimento, de humanidade.\nIdosos, sem-abrigo, consumidores de substâncias psicoativas, antigos lojistas. É este o corpus deste trabalho.",
     next: "F130",
   },
 
