@@ -185,7 +185,7 @@ const cosmosData = [
     caption: "Trintignant 1995",
     caption2: "Marie \u00A0\u00A0\u00A0\u00A0 1995",
     media: "media/images/F025_marieTRINTIGNANTb.webp",
-    next: "F0420",
+    next: "F420",
   },
 
   {
@@ -1470,7 +1470,7 @@ const cosmosData = [
     col: 32,
     type: "fotografia",
     caption: "L 2022",
-    caption2: "LEONOR \u00A0\u00A0\u00A0\u00A0 2022",
+    caption2: "Leonor \u00A0\u00A0\u00A0\u00A0 2022",
     media: "media/images/F420_LOLAmalarra_01.webp",
     next: "F048-2",
   },
