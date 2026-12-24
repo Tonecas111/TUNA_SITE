@@ -185,7 +185,7 @@ const cosmosData = [
     caption: "Trintignant 1995",
     caption2: "Marie \u00A0\u00A0\u00A0\u00A0 1995",
     media: "media/images/F025_marieTRINTIGNANTb.webp",
-    next: "F048-2",
+    next: "F0420",
   },
 
   {
@@ -403,7 +403,7 @@ const cosmosData = [
     type: "fotografia",
     caption: "IR 2017",
     caption2: "Celine \u00A0\u00A0\u00A0\u00A0 2017",
-    media: "media/images/F048-2_celineIR.webp",
+    media: "media/images/F048-2b_CELINE_IR_01.webp",
     next: "F414",
   },
 
@@ -1462,6 +1462,17 @@ const cosmosData = [
     caption2: "B \u00A0\u00A0\u00A0\u00A0 2017",
     media: "media/images/F417_CADERNOtuna10.webp",
     next: "F074-2",
+  },
+
+   {
+    id: "F420",
+    row: 5,
+    col: 32,
+    type: "fotografia",
+    caption: "L 2022",
+    caption2: "LEONOR \u00A0\u00A0\u00A0\u00A0 2022",
+    media: "media/images/F420_LOLAmalarra_01.webp",
+    next: "F048-2",
   },
   
   // ===== VIDEO =====
