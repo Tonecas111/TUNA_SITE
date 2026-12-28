@@ -1,7 +1,7 @@
 // ============================================================
 //  INTRO — plays the opening video, then reveals the cosmos.
 //  Loaded at the top of <body> so it covers the page at once.
-//  Open cosmos.html?intro to force it while testing.
+//  Open index.html?intro to force it while testing.
 // ============================================================
 (function () {
   const INTRO_CONFIG = {
