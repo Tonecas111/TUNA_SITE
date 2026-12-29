@@ -7,7 +7,7 @@
   position: fixed;
   inset: 0;
   z-index: 10000;
-  background: #e23034; /* same red as the video: no flash while it loads */
+  background: #caadff;
   transition: opacity 0.9s ease;
 }
 

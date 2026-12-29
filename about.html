@@ -1,44 +1,64 @@
-  <!doctype html>
+<!doctype html>
 <html lang="pt">
   <head>
     <meta charset="UTF-8" />
 
     <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WCC3MTXF">
-  </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtm.js?id=GTM-WCC3MTXF"
+    ></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
     </script>
-    
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sobre — João Tuna</title>
- <!-- Google Fonts: preconnect speeds up the font request handshake -->
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/png"
+      href="media/favicon/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link rel="icon" type="image/svg+xml" href="media/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="media/favicon/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="media/favicon/apple-touch-icon.png"
+    />
+    <meta name="apple-mobile-web-app-title" content="Tuna" />
+    <link rel="manifest" href="media/favicon/site.webmanifest" />
+    <!-- Google Fonts: preconnect speeds up the font request handshake -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-     <!-- Primary typeface: IBM Plex Sans (light / regular / medium) -->
+    <!-- Primary typeface: IBM Plex Sans (light / regular / medium) -->
     <link
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500&display=swap"
       rel="stylesheet"
     />
- <!-- Page-specific styles -->
+    <!-- Page-specific styles -->
     <link rel="stylesheet" href="css/about.css" />
   </head>
   <body>
-      <!-- ============================================================
+    <!-- ============================================================
          Back button — returns the user to the main "cosmos" view.
          The minus sign ("−") is used as a minimalist visual cue;
          aria-label keeps it accessible for screen readers.
          ============================================================ -->
     <a href="index.html" class="back-btn" aria-label="Voltar">−</a>
- <!-- ============================================================
+    <!-- ============================================================
          Page header — author's name as the main title (H1)
          ============================================================ -->
     <header class="about-header">
       <h1>JOÃO TUNA</h1>
     </header>
-  <!-- ============================================================
+    <!-- ============================================================
          Main content — biography and copyright notice
          .p1: short professional biography
          .p2: legal / copyright statement
@@ -62,21 +82,21 @@
         laws.
       </p>
     </main>
- <!-- ============================================================
+    <!-- ============================================================
          Footer — contact links
          External links use target="_blank" + rel="noopener"
          to open in a new tab safely (prevents tabnabbing).
          ============================================================ -->
     <footer class="about-contacts">
       <a href="mailto:jjtuna@gmail.com">jjtuna@gmail.com</a>
-        <!-- External portfolio on Cargo Collective -->
+      <!-- External portfolio on Cargo Collective -->
       <a
         href="https://cargocollective.com/tonecas"
         target="_blank"
         rel="noopener"
         >cargo collective</a
       >
-       <!-- Instagram profile -->
+      <!-- Instagram profile -->
       <a
         href="https://www.instagram.com/joao.tuna/"
         target="_blank"
