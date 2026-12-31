@@ -2172,7 +2172,7 @@ const cosmosData = [
     row: 13,
     col: 7,
     type: "texto",
-    caption: "Boi não é um boi",
+    caption: "Um boi não é um boi",
     caption2:
       'Para lá do Hábito ou "Boi" não é um Boi \u00A0\u00A0\u00A0\u00A0 Figurinos \u00A0\u00A0\u00A0\u00A0 Edições Afrontamento \u00A0\u00A0\u00A0\u00A0 2018',
     text: "'E' tem assim uma tarefa a cumprir, a responsabilidade sobre a construção do significado do que lhe é dado a ver, sobre a compreensão da coisa cénica. Mais, é-lhe exigido o conhecimento dos códigos teatrais, da simbologia dos signos, da função da ficção; este é o bilhete que 'E' deve adquirir para se poder sentar, em total liberdade, defronte da cena teatral. A cena é diversa da realidade, ainda que possa enunciar um mundo possível não abandona, nunca, a propriedade do valor simbólico (...)",
